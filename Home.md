@@ -48,5 +48,19 @@
 9. 接口测试：在线接口文档管理，方便接口测试。
 10. 连接池监视：监视当期系统数据库连接池状态，可进行分析SQL找出系统性能瓶颈。
 
+# 技术选型
+* 核心框架：Spring Framework
+* 安全框架：Apache Shiro
+* 视图框架：Spring MVC
+* 服务端验证：Hibernate Validator
+* 布局框架：SiteMesh
+* 持久层框架：MyBatis
+* 数据库连接池：Alibaba Druid
+* 缓存框架：Ehcache
+* 日志管理：SLF4J、Log4j
+* 生产者消费者：Disruptor
+* 工具类：Apache Commons、Jackson、Xstream、Dozer、POI
+* 短信平台：阿里短信
+
 # Release Notes
 * [v1.0.0](https://github.com/topsale/leesite/wiki/LeeSite-1.0.0-Release-Notes)
