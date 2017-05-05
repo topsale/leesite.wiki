@@ -49,6 +49,7 @@
 10. 连接池监视：监视当期系统数据库连接池状态，可进行分析SQL找出系统性能瓶颈。
 
 # 技术选型
+* UI框架：Bootstrap MetroNic
 * 核心框架：Spring Framework
 * 安全框架：Apache Shiro
 * 视图框架：Spring MVC
@@ -61,6 +62,12 @@
 * 生产者消费者：Disruptor
 * 工具类：Apache Commons、Jackson、Xstream、Dozer、POI
 * 短信平台：阿里短信
+
+# 开发环境
+* Java
+* Maven
+* Git
+* IDEA
 
 # Release Notes
 * [v1.0.0](https://github.com/topsale/leesite/wiki/LeeSite-1.0.0-Release-Notes)
