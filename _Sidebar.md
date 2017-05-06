@@ -7,5 +7,7 @@
 
 **[代码结构与配置](https://github.com/topsale/leesite/wiki/%E4%BB%A3%E7%A0%81%E7%BB%93%E6%9E%84%E4%B8%8E%E9%85%8D%E7%BD%AE)**
 
+**[内置组件的应用](https://github.com/topsale/leesite/wiki/%E5%86%85%E7%BD%AE%E7%BB%84%E4%BB%B6%E7%9A%84%E5%BA%94%E7%94%A8)**
+
 # Release Notes
 **[v1.0.0](https://github.com/topsale/leesite/wiki/LeeSite-1.0.0-Release-Notes)**
