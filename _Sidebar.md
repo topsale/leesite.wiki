@@ -11,5 +11,7 @@
 
 **[代码生成器的应用](https://github.com/topsale/leesite/wiki/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90%E5%99%A8%E7%9A%84%E5%BA%94%E7%94%A8)**
 
+**[Echars 封装类的调用](https://github.com/topsale/leesite/wiki/Echars-%E5%B0%81%E8%A3%85%E7%B1%BB%E8%B0%83%E7%94%A8)**
+
 # Release Notes
 **[v1.0.0](https://github.com/topsale/leesite/wiki/LeeSite-1.0.0-Release-Notes)**
