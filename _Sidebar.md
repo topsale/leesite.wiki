@@ -9,5 +9,7 @@
 
 **[内置组件的应用](https://github.com/topsale/leesite/wiki/%E5%86%85%E7%BD%AE%E7%BB%84%E4%BB%B6%E7%9A%84%E5%BA%94%E7%94%A8)**
 
+**[代码生成器的应用](https://github.com/topsale/leesite/wiki/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90%E5%99%A8%E7%9A%84%E5%BA%94%E7%94%A8)**
+
 # Release Notes
 **[v1.0.0](https://github.com/topsale/leesite/wiki/LeeSite-1.0.0-Release-Notes)**
