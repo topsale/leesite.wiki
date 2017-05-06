@@ -10,7 +10,7 @@
 <dependency>
 	<groupId>com.lmax</groupId>
 	<artifactId>disruptor</artifactId>
-	<version>${disruptor.version}</version>
+	<version>3.3.6</version>
 </dependency>
 ```
 
