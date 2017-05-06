@@ -42,7 +42,7 @@ private Map<String,Double[][]> axisDataArr;
 	yAxisIndex="${yAxisIndex}"/>
 ```
 
-## 搭配时间轴折线图 lineTimeLine 的数据格式
+## 搭配时间轴折线图 LineTimeLine 的数据格式
 
 ```java
 //X轴的数据
