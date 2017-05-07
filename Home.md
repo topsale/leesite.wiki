@@ -79,4 +79,7 @@
 6. 强制访问：系统对所有管理端链接都进行用户身份权限验证，防止用户直接填写url进行访问。
 
 # Release Notes
+
 * [v1.0.0](https://github.com/topsale/leesite/wiki/LeeSite-1.0.0-Release-Notes)
+
+* [v1.0.1](https://github.com/topsale/leesite/wiki/LeeSite-1.0.1-Release-Notes)
