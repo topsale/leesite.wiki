@@ -85,3 +85,5 @@
 * [v1.0.1](https://github.com/topsale/leesite/wiki/LeeSite-1.0.1-Release-Notes)
 
 * [v1.0.2](https://github.com/topsale/leesite/wiki/LeeSite-1.0.2-Release-Notes)
+
+* [v1.0.3](https://github.com/topsale/leesite/wiki/LeeSite-1.0.3-Release-Notes)
