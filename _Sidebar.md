@@ -13,6 +13,8 @@
 
 **[Echars 封装类的调用](https://github.com/topsale/leesite/wiki/Echars-%E5%B0%81%E8%A3%85%E7%B1%BB%E8%B0%83%E7%94%A8)**
 
+**[百度富文本编辑器](https://github.com/topsale/leesite/wiki/%E7%99%BE%E5%BA%A6%E5%AF%8C%E6%96%87%E6%9C%AC%E7%BC%96%E8%BE%91%E5%99%A8)**
+
 # Release Notes
 **[v1.0.0](https://github.com/topsale/leesite/wiki/LeeSite-1.0.0-Release-Notes)**
 
