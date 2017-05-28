@@ -23,3 +23,5 @@
 **[v1.0.3](https://github.com/topsale/leesite/wiki/LeeSite-1.0.3-Release-Notes)**
 
 **[v1.0.4](https://github.com/topsale/leesite/wiki/LeeSite-1.0.4-Release-Notes)**
+
+**[v1.1.0](https://github.com/topsale/leesite/wiki/LeeSite-1.1.0-Release-Notes)**
